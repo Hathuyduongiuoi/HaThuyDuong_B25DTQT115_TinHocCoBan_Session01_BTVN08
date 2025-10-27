@@ -1,0 +1,152 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/28.2.8 Chrome/140.0.7339.240 Electron/38.4.0 Safari/537.36" version="28.2.8">
+  <diagram name="Trang-1" id="fiPosgJ9vASG5U9NKKA5">
+    <mxGraphModel dx="2779" dy="1510" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="uzJGLQOGyco4hCEXk53W-56" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="uzJGLQOGyco4hCEXk53W-1" target="uzJGLQOGyco4hCEXk53W-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-1" value="Bắt đầu&amp;nbsp;" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="-80" y="170" width="150" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-3" value="Nhập thẻ ATM&lt;div&gt;(đưa thẻ vào máy )&lt;/div&gt;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="210" y="175" width="130" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-5" target="uzJGLQOGyco4hCEXk53W-7" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-5" value="Nhập mã pin ( qua bàn phím)" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="210" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.555;entryY=-0.006;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-3" target="uzJGLQOGyco4hCEXk53W-5" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="277" y="250" />
+              <mxPoint x="277" y="250" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-7" target="uzJGLQOGyco4hCEXk53W-14" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-7" value="kiểm tra pin" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="620" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" parent="1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="730" y="429.98" as="sourcePoint" />
+            <mxPoint x="909.9777777777776" y="440.0466666666666" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="910" y="430.05" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-24" value="không" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="uzJGLQOGyco4hCEXk53W-22" vertex="1" connectable="0">
+          <mxGeometry x="-0.5214" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-27" target="uzJGLQOGyco4hCEXk53W-25" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-14" value="pin đúng&amp;nbsp;" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="640" y="380" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-16" value="thông báo lỗi&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="900" y="405" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-20" value="kết thúc" style="ellipse;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" parent="1" vertex="1">
+          <mxGeometry x="900" y="640" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-32" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-25" target="uzJGLQOGyco4hCEXk53W-31" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-25" value="hiện thị thanh menu" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="400" y="390" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-31" target="uzJGLQOGyco4hCEXk53W-33" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-31" value="rút tiền&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="190" y="390" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-37" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-33" target="uzJGLQOGyco4hCEXk53W-36" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-33" value="nhập số tiền cần rút&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="190" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-42" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="uzJGLQOGyco4hCEXk53W-36" target="uzJGLQOGyco4hCEXk53W-39" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-43" value="khôngg" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="uzJGLQOGyco4hCEXk53W-42" vertex="1" connectable="0">
+          <mxGeometry x="-0.2044" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-46" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-36" target="uzJGLQOGyco4hCEXk53W-45" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-47" value="có" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" parent="uzJGLQOGyco4hCEXk53W-46" vertex="1" connectable="0">
+          <mxGeometry x="-0.1867" y="1" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-36" value="kiểm tra số dư" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="390" y="530" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-14" target="uzJGLQOGyco4hCEXk53W-27" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="640" y="420" as="sourcePoint" />
+            <mxPoint x="520" y="420" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-27" value="có" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" parent="1" vertex="1">
+          <mxGeometry x="560" y="405" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-44" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-39" target="uzJGLQOGyco4hCEXk53W-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-39" value="k đủ số dư" style="rhombus;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;" parent="1" vertex="1">
+          <mxGeometry x="650" y="520" width="80" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.628;entryY=-0.004;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-16" target="uzJGLQOGyco4hCEXk53W-20" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="960" y="640" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-49" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.75;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-45" target="uzJGLQOGyco4hCEXk53W-48" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="390" y="692" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-45" value="xử lí giao dịch&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;" parent="1" vertex="1">
+          <mxGeometry x="390" y="660" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-48" value="phát tiền mặt&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="190" y="650" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-53" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="uzJGLQOGyco4hCEXk53W-50" target="uzJGLQOGyco4hCEXk53W-52" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-50" value="in biên lai" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="180" y="750" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-51" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.586;entryY=-0.028;entryDx=0;entryDy=0;entryPerimeter=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-48" target="uzJGLQOGyco4hCEXk53W-50" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-54" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" parent="1" source="uzJGLQOGyco4hCEXk53W-52" target="uzJGLQOGyco4hCEXk53W-20" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="uzJGLQOGyco4hCEXk53W-52" value="trả lại thẻ&amp;nbsp;" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" parent="1" vertex="1">
+          <mxGeometry x="180" y="890" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
